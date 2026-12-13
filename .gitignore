@@ -1,0 +1,9 @@
+build/
+.gradle/
+*.iml
+local.properties
+.idea/
+# Binários do Discord SDK e do Live2D são parte do projeto: nunca ignorar
+!*.jar
+!*.so
+!*.aar

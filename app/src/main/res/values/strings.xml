@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BongoCat</string>
+    <string name="descricao_servico">Lê as teclas e o mouse físicos só para animar o gatinho na tela. Nada é gravado nem enviado.</string>
+</resources>
